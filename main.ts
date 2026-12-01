@@ -2,7 +2,7 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT =
-  "I die as I lived: at 1%, pretending I still had 20% left.";
+  "I have been at 1% for twenty minutes. The percentage was a lie all along. Goodbye.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
